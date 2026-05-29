@@ -15,7 +15,7 @@
  */
 package org.onehippo.forge.templating.support.core.helper;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.hippoecm.hst.container.RequestContextProvider;
 import org.hippoecm.hst.content.beans.standard.HippoHtmlBean;
 import org.hippoecm.hst.content.rewriter.ContentRewriter;

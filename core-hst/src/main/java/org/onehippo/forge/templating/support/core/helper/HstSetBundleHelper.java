@@ -15,7 +15,7 @@
  */
 package org.onehippo.forge.templating.support.core.helper;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.hippoecm.hst.resourcebundle.CompositeResourceBundle;
 import org.hippoecm.hst.resourcebundle.ResourceBundleUtils;
 import org.onehippo.forge.templating.support.core.servlet.TemplateRequestContext;

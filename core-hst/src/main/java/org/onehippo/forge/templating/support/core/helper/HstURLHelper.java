@@ -17,7 +17,7 @@ package org.onehippo.forge.templating.support.core.helper;
 
 import java.util.Map;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.hippoecm.hst.core.component.HstURL;
 import org.onehippo.forge.templating.support.core.servlet.TemplateRequestContext;
 import org.onehippo.forge.templating.support.core.util.QueryStringUtils;
