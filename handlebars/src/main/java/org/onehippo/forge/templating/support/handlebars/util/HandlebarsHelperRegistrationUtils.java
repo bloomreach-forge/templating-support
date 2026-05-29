@@ -20,7 +20,7 @@ import java.lang.reflect.Modifier;
 import java.util.HashSet;
 import java.util.Set;
 
-import org.apache.commons.lang.StringUtils;
+import org.apache.commons.lang3.StringUtils;
 import org.onehippo.forge.templating.support.handlebars.helper.LenientMethodHelper;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

@@ -1,5 +1,5 @@
 /*
- * Copyright 2018-2024 Bloomreach B.V. (http://www.bloomreach.com)
+ * Copyright 2018-2025 Bloomreach B.V. (https://www.bloomreach.com)
  * 
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -17,8 +17,8 @@ package org.onehippo.forge.templating.support.core.servlet;
 
 import org.easymock.EasyMock;
 import org.hippoecm.hst.core.container.ComponentManager;
-import org.junit.Before;
-import org.junit.Test;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import org.springframework.mock.web.MockHttpServletRequest;
 import org.springframework.mock.web.MockHttpServletResponse;
 import org.springframework.mock.web.MockServletConfig;
@@ -34,7 +34,7 @@ import java.io.IOException;
 import java.util.HashMap;
 import java.util.Map;
 
-import static org.junit.Assert.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class AbstractHstTemplateServletTest {
 
@@ -47,7 +47,7 @@ public class AbstractHstTemplateServletTest {
     private ComponentManager componentManager;
     private Map<String, Boolean> servletNameClearTemplateCacheMap = new HashMap<>();
 
-    @Before
+    @BeforeEach
     public void setUp() throws Exception {
         servletContext = new MockServletContext();
 
